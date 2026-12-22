@@ -106,7 +106,7 @@ This command will generate distributions showing the resolution of the parallel 
 {: .challenge}
 
 > ## Solution 3.2
-> The MET resolution degrades significantly as pileup increases, with an average deterioration of approximately 4 GeV per additional pileup vertex.
+> The MET resolution degrades significantly as pileup increases, with an average deterioration of approximately 4 GeV for every 10 additional pileup vertices.
 >
 >  <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 5px;">
 >  <figure style="margin: 0; text-align: center; width: 45%;">

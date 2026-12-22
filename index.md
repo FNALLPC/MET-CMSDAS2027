@@ -37,7 +37,12 @@ _Follow the CMS workbook on MET analysis:_ [WorkBookMETAnalysis](https://twiki.c
 
 ### Facilitators CMSDAS LPC 2027
 
-<img src="fig/photo_facilitators.pdf" alt="" style="width:80%">
+* **Sena Durgut** (Carnegie Mellon University), lead facilitator
+* Matteo Cremonesi (Carnegie Mellon University)
+* Grace Cummings (Fermilab)
+* Yihui Lai (Princeton University)
+* Kyungmin Park (Fermilab)
+* Adam Vendrasco (University of Tennessee, Knoxville)
 
 
 ### Support
