@@ -29,13 +29,13 @@ cmsrel CMSSW_14_0_7
 cd CMSSW_14_0_7/src
 cmsenv
 
-git clone git@github.com:FNALLPC/MET-CMSDAS2026.git -b main
+git clone git@github.com:FNALLPC/MET-CMSDAS2027.git -b main
 scram b -j4
 ~~~
 {: .language-bash}
 
 > ## Remember
-> Once you clone the repository, using the `main` branch, the necessary scripts for this lesson are located in `MET-CMSDAS2026/CMSDAS_MET_Analysis/test` and `MET-CMSDAS2026/scripts`.
+> Once you clone the repository, using the `main` branch, the necessary scripts for this lesson are located in `MET-CMSDAS2027/CMSDAS_MET_Analysis/test` and `MET-CMSDAS2027/scripts`.
 {: .callout}
 
 Activate your grid certificate:
